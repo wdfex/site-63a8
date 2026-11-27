@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>拾光茶室 · 一盏茶的片刻</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="#">
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 20C12 20 19 14 19 5 11 5 4 10 4 18z"/><path d="M4 20c0-6 3-9 8-11"/></svg>
+    <span>拾光茶室</span>
+  </a>
+  <nav class="links">
+    <a href="#timer">泡茶计时</a>
+    <a href="#menu">今日茶单</a>
+    <a href="#space">茶室</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow">城南 · 老槐树下</p>
+    <h1>把水烧开，<br>等一片叶子醒来</h1>
+    <p class="lead">不赶时间的茶，才泡得出味道。我们每天只备十二款茶，售完便打烊。</p>
+    <div class="row">
+      <a class="btn" href="#timer">开始泡茶</a>
+      <a class="btn ghost" href="#menu">看看茶单</a>
+    </div>
+  </section>
+
+  <section class="card" id="timer">
+    <h2>泡茶计时</h2>
+    <p class="hint">选一款茶，我们替你数着秒。</p>
+    <div class="chips" id="chips"></div>
+    <div class="ring"><div class="dial" id="dial">01:30</div></div>
+    <p class="note" id="note">尚未选择</p>
+    <div class="row">
+      <button class="btn" id="start" type="button">开始</button>
+      <button class="btn ghost" id="reset" type="button">重置</button>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <h2>今日茶单</h2>
+    <div class="grid">
+      <article class="card">
+        <span class="tag">绿茶</span>
+        <h3>明前龙井</h3>
+        <p>豆香清亮，入口回甘，八十五度水最相宜。</p>
+        <b>¥58</b>
+      </article>
+      <article class="card">
+        <span class="tag">白茶</span>
+        <h3>白毫银针</h3>
+        <p>汤色浅杏，毫香绵长，适合坐一整个下午。</p>
+        <b>¥68</b>
+      </article>
+      <article class="card">
+        <span class="tag">红茶</span>
+        <h3>正山小种</h3>
+        <p>松烟缭绕，喉韵温厚，配一块手作米糕正好。</p>
+        <b>¥52</b>
+      </article>
+    </div>
+  </section>
+
+  <section class="card space" id="space">
+    <h2>关于这间茶室</h2>
+    <p>十六平米，一张长桌，两面开窗。手冲、盖碗、冷萃都能点。下午三点后人声渐低，适合带一本书坐到黄昏。周六晚有茶会，八人一席，需提前三日预约。</p>
+    <p class="meta">📍 城南槐安路 17 号 · 周二至周日 10:00—22:00</p>
+  </section>
+</main>
+
+<footer><p>拾光茶室 · 慢一点，也能到</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
